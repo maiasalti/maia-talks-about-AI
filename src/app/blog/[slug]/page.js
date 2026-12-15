@@ -28,6 +28,7 @@ import { JSpaceEvolvingTrajectory } from "../../../components/JSpaceEvolvingTraj
 import { TransformerDiagram } from "../../../components/TransformerDiagram";
 import { JSpacePropertiesGrid } from "../../../components/JSpacePropertiesGrid";
 import { ZeroShotComparisonTable } from "../../../components/ZeroShotComparisonTable";
+import { MathsDiscoveriesChart } from "../../../components/MathsDiscoveriesChart";
 import { Dropdown } from "../../../components/Dropdown";
 import { Term } from "../../../components/Term";
 
@@ -88,6 +89,7 @@ export default async function PostPage({ params }) {
                 TransformerDiagram,
                 JSpacePropertiesGrid,
                 ZeroShotComparisonTable,
+                MathsDiscoveriesChart,
                 Dropdown,
                 Term
               }}
